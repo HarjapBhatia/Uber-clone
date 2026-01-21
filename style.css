@@ -354,3 +354,22 @@
     text-underline-offset: 7px;
 }
 
+
+
+@media screen and (max-width: 1136px) {
+    .list{
+        display: none;
+    }
+    .second-head>ul{
+        display: none;
+    }
+    .first{
+        justify-content: start;
+    }
+    .schedule{
+        display: none;
+    }
+    .f-right{
+        display: none;
+    }
+}
