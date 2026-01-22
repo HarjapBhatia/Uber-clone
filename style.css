@@ -3,6 +3,7 @@
     margin: 0px;
     padding: 0px;
     font-family: poppins;
+
 }
 
 .header{
@@ -58,6 +59,7 @@
     text-decoration: none;
     align-items: center;
     font-size: small;
+    font-weight: 600;
     color: white;
 }
 
@@ -355,6 +357,105 @@
 }
 
 
+.groupride{
+    display: flex;
+    width: 85vw;
+    margin-top: 130px;
+    height: 400px;
+    margin-left: 100px;
+    justify-content: space-around;
+}
+
+.gr-left{
+    background-image: url("https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=552/height=311/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mNzdhYTM4MC1hMzc4LTQ3YmYtOGI4OC1hYWJhMTU4N2VmZGQucG5n");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 80%;
+    width: 60%;
+}
+
+.gr-right{
+    width: 40%;
+    font-size: medium;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.gr-right>a{
+    color: black;
+    text-decoration: underline solid rgb(173, 173, 173);
+    text-underline-offset: 7px;
+}
+
+
+.travel{
+    display: flex;    
+    width: 85vw;
+    flex-direction: column;
+    gap: 30px;
+    margin: auto;
+    align-items: flex-start;
+}
+
+.travel>h1{
+    font-weight: 600;
+    text-align: left;
+}
+
+.tbx-cont{
+    display: flex;
+    margin-left: 5px;
+    gap: 40px;
+}
+
+.tbx{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.tbx>h2{
+    font-weight: 500;
+    font-size: large;
+}
+.tbx>p{
+    font-size: medium;
+}
+
+.tbx>button{
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: medium;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 500;
+    padding: 8px 8px;
+}
+#tb1{
+    width: 55%;
+}
+#tb2,#tb3{
+    width: 40%;
+}
+
+.tbx-img{
+    height: 350px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#ti1{
+    background-image: url("https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=536/height=536/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy81NGY2MDE2MS1jZjZiLTQ0MDEtYTMwOS04YmIxOTZjMDAxNGMuanBn");
+}
+#ti2{
+    background-image: url("https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=536/height=536/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n");
+}
+#ti3{
+    background-image: url("https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=536/height=536/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9iOGMzOWRlMC02ZTEzLTQ4NWItYmE0NS02NjUxMTE3MGM2MmEuanBn");
+}
+
+
 
 @media screen and (max-width: 1136px) {
     .list{
@@ -371,5 +472,19 @@
     }
     .f-right{
         display: none;
+    }
+    .plan-cont{
+        flex-direction: column;
+    }
+    .rp-bx{
+        justify-content: left;
+    }
+    .left-plan{
+        padding: 20px;
+    }    
+}
+@media screen and (max-width: 600px) {
+    .left-plan{
+        background-image: none;
     }
 }
