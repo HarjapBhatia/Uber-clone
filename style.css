@@ -5,6 +5,11 @@
     font-family: poppins;
 
 }
+header{
+    position: sticky;
+    top: 0px;
+    z-index: 999;
+}
 
 .header{
     background-color: black;
@@ -310,7 +315,9 @@
     border: none;
     padding: 8px 10px;
 }
-
+.main-pl{
+    display: flex;
+}
 .left-plan>button{
     width: 40%;
     border: none;
@@ -356,22 +363,19 @@
     text-underline-offset: 7px;
 }
 
-
 .groupride{
     display: flex;
+    margin-bottom: 120px;
     width: 85vw;
     margin-top: 130px;
-    height: 400px;
     margin-left: 100px;
     justify-content: space-around;
+    padding: 10px;
 }
 
-.gr-left{
-    background-image: url("https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=552/height=311/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mNzdhYTM4MC1hMzc4LTQ3YmYtOGI4OC1hYWJhMTU4N2VmZGQucG5n");
-    background-size: contain;
-    background-repeat: no-repeat;
-    height: 80%;
-    width: 60%;
+.gr-left img{
+    height: 100%;
+    width: 100%;
 }
 
 .gr-right{
@@ -405,7 +409,8 @@
 }
 
 .tbx-cont{
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     margin-left: 5px;
     gap: 40px;
 }
@@ -576,7 +581,7 @@
     .f-right{
         display: none;
     }
-    .plan-cont{
+    .main-pl{
         flex-direction: column;
     }
     .rp-bx{
@@ -585,9 +590,31 @@
     .left-plan{
         padding: 20px;
     }    
+    .sug-int{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .tbx-cont{
+        grid-template-columns: 1fr 1fr;
+    }
+    .groupride{
+        flex-direction: column;
+        gap: 70px;
+        align-items: center;
+    }
+    .gr-left img{
+        height: 90%;
+        width: 90%;
+    }
 }
 @media screen and (max-width: 600px) {
     .left-plan{
         background-image: none;
+    }
+    .sug-int{
+        grid-template-columns: 1fr;
+    }
+    .tbx-cont{
+        grid-template-columns: 1fr;
     }
 }
